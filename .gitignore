@@ -1,0 +1,8 @@
+.env
+VisDrone2019-VID-val.zip
+rustfs-data/
+rustfs-logs/
+metadata.ducklake
+metadata.ducklake.wal
+__pycache__/
+*.pyc
